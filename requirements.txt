@@ -1,0 +1,5 @@
+streamlit
+openai
+python-dotenv
+pandas
+pillowpip install -r requirements.txt
